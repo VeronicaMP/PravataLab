@@ -5,7 +5,7 @@
       "Julien Klimmt",
       "Carolina Cardoso Gonçalves",
       "J. V. Montgomery",
-      "Stephan A. Müller",
+      "Stephan A. Mueller",
       "Merle Bublitz",
       "S. Filser",
       "L. Paeger",
@@ -36,7 +36,7 @@
     ],
     "journal": "Nature Neuroscience",
     "link": "https://doi.org/10.1038/s41593-026-02367-0",
-    "citations": 1
+    "citations": 3
   },
   {
     "title": "In preprints - is birth driving cortical maturation?",
@@ -86,23 +86,23 @@
   {
     "title": "Human cerebral assembloids as a model to study the interaction of glioblastoma with resident glial cells",
     "authors": [
-      "Sofia Kalpazidou",
+      "S. Kalpazidou",
       "Polyxeni Moysidou-Tsiorva",
-      "Buse Özbaykent",
+      "B. Özbaykent",
       "E. Balcioglu",
       "M. Richter",
-      "Elijah R. Shelton",
-      "Michael Frischmann",
-      "Jovana Spalevic",
+      "E. Shelton",
+      "M. Frischmann",
+      "J. Spalevic",
       "P. Harter",
       "C. Delbridge",
       "Arthur Wagner",
-      "Maria Goldberg",
+      "M. Goldberg",
       "C. Negwer",
-      "Bernhard Meyer",
-      "Jürgen Schlegel",
+      "B. Meyer",
+      "J. Schlegel",
       "F. Serwane",
-      "Julia Schneider",
+      "J. Schneider",
       "D. M. Bühler",
       "R. Glass",
       "Miloš Ninković",
@@ -182,7 +182,7 @@
       "Julien Klimmt",
       "Carolina Cardoso Gonçalves",
       "J. V. Montgomery",
-      "Stephan A. Müller",
+      "Stephan A. Mueller",
       "Merle Bublitz",
       "S. Filser",
       "L. Paeger",
@@ -331,7 +331,7 @@
     ],
     "journal": "bioRxiv",
     "link": "https://doi.org/10.1038/s41467-025-56998-1",
-    "citations": 10
+    "citations": 11
   },
   {
     "title": "An O-GlcNAc transferase pathogenic variant linked to intellectual disability affects pluripotent stem cell self-renewal",
@@ -355,6 +355,21 @@
     "journal": "Disease Models & Mechanisms",
     "link": "https://doi.org/10.1242/dmm.049132",
     "citations": 17
+  },
+  {
+    "title": "Clinical and Molecular Overview of Cortical Malformations",
+    "authors": [
+      "V. Pravata",
+      "P. Gressens",
+      "S. andCappello"
+    ],
+    "date": [
+      2023,
+      1
+    ],
+    "journal": "Neocortical Neurogenesis in Development and Evolution",
+    "link": "https://doi.org/10.1002/9781119860914.ch27",
+    "citations": 0
   },
   {
     "title": "An O-GlcNAc transferase pathogenic variant that affects pluripotent stem cell self-renewal",
@@ -411,7 +426,7 @@
     ],
     "journal": "Nature Communications",
     "link": "https://doi.org/10.1038/s41467-022-32904-x",
-    "citations": 26
+    "citations": 27
   },
   {
     "title": "The citron homology domain as a scaffold for Rho1 signaling",
@@ -443,7 +458,7 @@
       "S. Bonelli",
       "M. Calligaris",
       "Elisa Monaca",
-      "Stephan A. Müller",
+      "Stephan A. Mueller",
       "S. Lichtenthaler",
       "S. Scilabra"
     ],
@@ -456,37 +471,12 @@
     "citations": 7
   },
   {
-    "title": "An intellectual disability syndrome with single-nucleotide variants in O-GlcNAc transferase",
-    "authors": [
-      "V. Pravata",
-      "Michaela Omelková",
-      "Marios P. Stavridis",
-      "Chelsea M. Desbiens",
-      "Hannah M. Stephen",
-      "D. Lefeber",
-      "J. Gécz",
-      "M. Gundogdu",
-      "K. Õunap",
-      "S. Joss",
-      "C. Schwartz",
-      "L. Wells",
-      "D. van Aalten"
-    ],
-    "date": [
-      2020,
-      1
-    ],
-    "journal": "European Journal of Human Genetics",
-    "link": "https://doi.org/10.1038/s41431-020-0589-9",
-    "citations": 64
-  },
-  {
     "title": "University of Dundee An intellectual disability syndrome with single nucleotide variants in O-GlcNAc Transferase Pravata,",
     "authors": [
       "V. Pravata",
       "Michaela Omelková",
       "Marios P. Stavridis",
-      "Chelsea M. Desbiens",
+      "Chelsea Desbiens",
       "Hannah M. Stephen",
       "D. Lefeber",
       "J. Gécz",
@@ -511,7 +501,7 @@
       "V. Pravata",
       "Michaela Omelková",
       "Marios P. Stavridis",
-      "Chelsea M. Desbiens",
+      "Chelsea Desbiens",
       "Hannah M. Stephen",
       "D. Lefeber",
       "J. Gécz",
@@ -528,7 +518,7 @@
     ],
     "journal": "European Journal of Human Genetics",
     "link": "https://doi.org/10.1038/s41431-020-0589-9",
-    "citations": 7
+    "citations": 67
   },
   {
     "title": "A missense mutation in the catalytic domain of O-GlcNAc transferase links perturbations in protein O-GlcNAcylation to X-linked intellectual disability",
